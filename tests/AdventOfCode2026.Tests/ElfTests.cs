@@ -7,8 +7,8 @@ public class ElfTests
     {
         // Arrange
         Elf elf = new Elf();
-        String expectedGreeting = "Hello";
-        String actualGreeting;
+        string expectedGreeting = "Hello";
+        string actualGreeting;
 
         // Act
         actualGreeting = elf.Greet();
