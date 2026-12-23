@@ -1,6 +1,6 @@
 public class FileReaderElf
 {
-    public List<string> ReadFile(string filePath)
+    public List<string> ReadFileAsStrings(string filePath)
     {
         List<string> lines = new List<string>();
 
@@ -14,5 +14,24 @@ public class FileReaderElf
         }
 
         return lines;
+    }
+
+    public List<int> ReadFileAsIntegers(string filePath)
+    {
+        List<int> integers = new List<int>();
+
+        using (StreamReader reader = new StreamReader(filePath))
+        {
+            string line;
+            while ((line = reader.ReadLine()) != null)
+            {
+                if (int.TryParse(line, out int integer))
+                {
+                    integers.Add(integer);
+                }
+            }
+        }
+
+        return integers;
     }
 }
