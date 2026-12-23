@@ -22,4 +22,10 @@
     <ProjectReference Include="..\..\src\AdventOfCode2026\AdventOfCode2026.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <None Update="TestData\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
 </Project>
