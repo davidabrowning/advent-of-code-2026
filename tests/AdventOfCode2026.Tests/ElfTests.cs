@@ -1,0 +1,19 @@
+﻿namespace AdventOfCode2026.Tests;
+
+public class ElfTests
+{
+    [Fact]
+    public void Greet_ReturnsExpectedGreeting()
+    {
+        // Arrange
+        Elf elf = new Elf();
+        String expectedGreeting = "Hello";
+        String actualGreeting;
+
+        // Act
+        actualGreeting = elf.Greet();
+
+        // Assert
+        Assert.Equal(expectedGreeting, actualGreeting);
+    }
+}
