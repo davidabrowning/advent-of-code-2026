@@ -2,6 +2,12 @@ public class IdSearchElf
 {
     public List<int> FindThreeMostCommonIds(List<int> input)
     {
-        return new List<int>();
+        List<int> mostCommonIds = new List<int>();
+        IEnumerable<IGrouping<int, int>> grouped = input.GroupBy(x => x).OrderByDescending(g => g.Count()).Take(3);
+        foreach (IGrouping<int, int> group in grouped)
+        {
+            mostCommonIds.Add(group.Key);
+        }
+        return mostCommonIds;
     }
 }
