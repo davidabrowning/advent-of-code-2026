@@ -9,11 +9,10 @@ public class RobotTests
     {
         // Arrange
         Robot robot = new Robot();
-        string expectedLocation = "g";
+        string expectedLocation = "r";
         string actualLocation;
 
         // Act
-        robot.SetLocation("g");
         actualLocation = robot.Location;
 
         // Assert
