@@ -1,0 +1,20 @@
+namespace AdventOfCode2026.Elves;
+
+public class CoordinatorElf
+{
+    public void Go()
+    {
+        Day01RunnerElf day01RunnerElf = new Day01RunnerElf();
+        string input = "";
+
+        while (input != "q" && input != "Q")
+        {
+            Console.Write("Which day would you like to run (1-12, Q to quit)? ");
+            input = Console.ReadLine() ?? "-1";
+
+            if (input == "1")
+                day01RunnerElf.Go();
+        }
+        Console.WriteLine("Quitting...");
+    }
+}

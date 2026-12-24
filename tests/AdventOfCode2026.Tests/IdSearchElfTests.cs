@@ -1,3 +1,5 @@
+using AdventOfCode2026.Elves;
+
 namespace AdventOfCode2026.Tests;
 
 public class IdSearchElfTests

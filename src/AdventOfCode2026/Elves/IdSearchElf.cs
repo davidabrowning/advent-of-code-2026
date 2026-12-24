@@ -1,3 +1,5 @@
+namespace AdventOfCode2026.Elves;
+
 public class IdSearchElf
 {
     public List<int> FindThreeMostCommonIds(List<int> input)
