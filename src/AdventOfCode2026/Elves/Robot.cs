@@ -8,9 +8,10 @@ public class Robot
     public string Location { get; private set; } = "r";
     public int DistanceTraveled { get; private set; } = 0;
 
-    public void SetLocation(string location)
+    public void Reset()
     {
-        Location = location;
+        Location = "r";
+        DistanceTraveled = 0;
     }
 
     public void FollowInstructions(string instructions)
