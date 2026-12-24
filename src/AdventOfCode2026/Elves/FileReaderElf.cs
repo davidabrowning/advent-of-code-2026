@@ -1,3 +1,5 @@
+namespace AdventOfCode2026.Elves;
+
 public class FileReaderElf
 {
     public List<string> ReadFileAsStrings(string filePath)

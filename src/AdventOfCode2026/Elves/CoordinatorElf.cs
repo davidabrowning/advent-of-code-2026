@@ -5,6 +5,7 @@ public class CoordinatorElf
     public void Go()
     {
         Day01RunnerElf day01RunnerElf = new Day01RunnerElf();
+        Day02RunnerElf day02RunnerElf = new Day02RunnerElf();
         string input = "";
 
         while (input != "q" && input != "Q")
@@ -14,6 +15,9 @@ public class CoordinatorElf
 
             if (input == "1")
                 day01RunnerElf.Go();
+
+            if (input == "2")
+                day02RunnerElf.Go();
         }
         Console.WriteLine("Quitting...");
     }
