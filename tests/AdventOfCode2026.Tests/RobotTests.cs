@@ -40,4 +40,27 @@ public class RobotTests
         // Assert
         Assert.Equal(expectedDistance, actualDistance);
     }
+
+    [Theory]
+    [InlineData("o", 1)]
+    [InlineData("r", 6)]
+    [InlineData("rybryb", 32)]
+    [InlineData("vrvbvg", 33)]
+    [InlineData("groovyyoyo", 55)]
+    [InlineData("roygbvroygbvroygbv", 103)]
+    public void RearrangedDistanceTraveled_ReturnsExpectedDistance(string instructions, int expectedDistance)
+    {
+        // Arrange
+        Robot robot = new Robot();
+        int actualDistance;
+        string rearrangedInstructions;
+
+        // Act
+        rearrangedInstructions = robot.RearrangeInstructions(instructions);
+        robot.FollowInstructions(rearrangedInstructions);
+        actualDistance = robot.DistanceTraveled;
+
+        // Assert
+        Assert.Equal(expectedDistance, actualDistance);
+    }
 }
