@@ -1,4 +1,4 @@
-namespace AdventOfCode2026;
+namespace AdventOfCode2026.Elves;
 
 public class Elf
 {

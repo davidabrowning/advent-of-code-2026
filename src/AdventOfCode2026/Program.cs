@@ -1,4 +1,6 @@
-﻿FileReaderElf fileReaderElf = new FileReaderElf();
+﻿using AdventOfCode2026.Elves;
+
+FileReaderElf fileReaderElf = new FileReaderElf();
 
 // Day 01
 IdSearchElf idSearchElf = new IdSearchElf();
