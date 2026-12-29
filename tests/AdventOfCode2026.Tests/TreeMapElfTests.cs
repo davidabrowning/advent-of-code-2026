@@ -4,14 +4,14 @@ namespace AdventOfCode2026.Tests;
 
 public class TreeMapElfTests
 {
-    [Fact]
-    public void Greet_ReturnsExpectedGreeting()
+    [Theory]
+    [InlineData("01", 1)]
+    public void CountSquares_ReturnsExpectedCount(string testNum, int expectedSquareCount)
     {
         // Arrange
         FileReaderElf fileReaderElf = new FileReaderElf();
-        List<string> treeRows = fileReaderElf.ReadFileAsStrings("TestData/Day03Test01.txt");
+        List<string> treeRows = fileReaderElf.ReadFileAsStrings($"TestData/Day03Test{testNum}.txt");
         TreeMapElf treeMapElf = new TreeMapElf(treeRows);
-        int expectedSquareCount = 1;
         int actualSquareCount;
 
         // Act
