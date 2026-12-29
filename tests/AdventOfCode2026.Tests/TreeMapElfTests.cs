@@ -6,6 +6,15 @@ public class TreeMapElfTests
 {
     [Theory]
     [InlineData("01", 1)]
+    [InlineData("02", 1)]
+    [InlineData("03", 1)]
+    [InlineData("04", 1)]
+    [InlineData("05", 2)]
+    [InlineData("06", 2)]
+    [InlineData("07", 2)]
+    [InlineData("08", 2)]
+    [InlineData("09", 5)]
+    [InlineData("10", 30)]
     public void CountSquares_ReturnsExpectedCount(string testNum, int expectedSquareCount)
     {
         // Arrange

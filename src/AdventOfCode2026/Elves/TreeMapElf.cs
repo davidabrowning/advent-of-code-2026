@@ -27,11 +27,13 @@ public class TreeMapElf
                     if (TreeRows[firstTreeRow][secondTreeX] == '.')
                         continue;
 
-                    for (int thirdTreeRow = firstTreeRow + 1; thirdTreeRow < Height; thirdTreeRow++)
-                    {
-                        if (TreeRows[thirdTreeRow][firstTreeX] == '#' && TreeRows[thirdTreeRow][secondTreeX] == '#')
-                            squareCount++;
-                    }
+                    int thirdTreeRow = firstTreeRow + (secondTreeX - firstTreeX);
+
+                    if (thirdTreeRow >= Height)
+                        continue;
+
+                    if (TreeRows[thirdTreeRow][firstTreeX] == '#' && TreeRows[thirdTreeRow][secondTreeX] == '#')
+                        squareCount++;
                 }                
             }
         }
