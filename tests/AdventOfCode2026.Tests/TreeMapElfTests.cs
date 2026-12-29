@@ -8,8 +8,9 @@ public class TreeMapElfTests
     public void Greet_ReturnsExpectedGreeting()
     {
         // Arrange
-        List<string> rows = new List<string> { "#...#", ".....", ".....", ".....", "#...#" };
-        TreeMapElf treeMapElf = new TreeMapElf(rows);
+        FileReaderElf fileReaderElf = new FileReaderElf();
+        List<string> treeRows = fileReaderElf.ReadFileAsStrings("TestData/Day03Test01.txt");
+        TreeMapElf treeMapElf = new TreeMapElf(treeRows);
         int expectedSquareCount = 1;
         int actualSquareCount;
 
