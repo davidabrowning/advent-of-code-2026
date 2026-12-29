@@ -35,6 +35,10 @@ public class TreeMapElfTests
     [InlineData("02", 1)]
     [InlineData("03", 1)]
     [InlineData("04", 1)]
+    [InlineData("05", 6)]
+    [InlineData("06", 6)]
+    [InlineData("07", 5)]
+    [InlineData("08", 196)]
     public void CountRotatedSquares_ReturnsExpectedCount(string testNum, int expectedSquareCount)
     {
         // Arrange
