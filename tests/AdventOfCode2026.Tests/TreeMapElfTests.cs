@@ -29,4 +29,24 @@ public class TreeMapElfTests
         // Assert
         Assert.Equal(expectedSquareCount, actualSquareCount);
     }
+
+    [Theory]
+    [InlineData("01", 1)]
+    [InlineData("02", 1)]
+    [InlineData("03", 1)]
+    [InlineData("04", 1)]
+    public void CountRotatedSquares_ReturnsExpectedCount(string testNum, int expectedSquareCount)
+    {
+        // Arrange
+        FileReaderElf fileReaderElf = new FileReaderElf();
+        List<string> treeRows = fileReaderElf.ReadFileAsStrings($"TestData/Day03/Part2/Test{testNum}.txt");
+        TreeMapElf treeMapElf = new TreeMapElf(treeRows);
+        int actualSquareCount;
+
+        // Act
+        actualSquareCount = treeMapElf.CountRotatedSquares();
+
+        // Assert
+        Assert.Equal(expectedSquareCount, actualSquareCount);
+    }
 }
