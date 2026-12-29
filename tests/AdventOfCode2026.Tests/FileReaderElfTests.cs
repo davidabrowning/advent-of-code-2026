@@ -13,7 +13,7 @@ public class FileReaderElfTests
         String actualFirstResult;
 
         // Act
-        List<string> results = fileReaderElf.ReadFileAsStrings("TestData/TestFile.txt");
+        List<string> results = fileReaderElf.ReadFileAsStrings("TestData/General/TestFile.txt");
         actualFirstResult = results[0];
 
         // Assert
@@ -29,7 +29,7 @@ public class FileReaderElfTests
         string actualSixthResult;
 
         // Act
-        List<string> results = fileReaderElf.ReadFileAsStrings("TestData/TestFile.txt");
+        List<string> results = fileReaderElf.ReadFileAsStrings("TestData/General/TestFile.txt");
         actualSixthResult = results[5];
 
         // Assert
@@ -45,7 +45,7 @@ public class FileReaderElfTests
         int actualFirstResult;
 
         // Act
-        List<int> results = fileReaderElf.ReadFileAsIntegers("TestData/TestFile.txt");
+        List<int> results = fileReaderElf.ReadFileAsIntegers("TestData/General/TestFile.txt");
         actualFirstResult = results[0];
 
         // Assert
@@ -61,7 +61,7 @@ public class FileReaderElfTests
         int actualSixthResult;
 
         // Act
-        List<int> results = fileReaderElf.ReadFileAsIntegers("TestData/TestFile.txt");
+        List<int> results = fileReaderElf.ReadFileAsIntegers("TestData/General/TestFile.txt");
         actualSixthResult = results[5];
 
         // Assert
