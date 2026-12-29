@@ -10,5 +10,8 @@ public class Day03RunnerElf
 
         int squareCount = treeMapElf.CountSquares();
         Console.WriteLine(squareCount);
+
+        int rotatedSquareCount = treeMapElf.CountRotatedSquares();
+        Console.WriteLine(rotatedSquareCount);
     }
 }
