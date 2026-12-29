@@ -19,7 +19,7 @@ public class TreeMapElfTests
     {
         // Arrange
         FileReaderElf fileReaderElf = new FileReaderElf();
-        List<string> treeRows = fileReaderElf.ReadFileAsStrings($"TestData/Day03Test{testNum}.txt");
+        List<string> treeRows = fileReaderElf.ReadFileAsStrings($"TestData/Day03/Part1/Test{testNum}.txt");
         TreeMapElf treeMapElf = new TreeMapElf(treeRows);
         int actualSquareCount;
 
