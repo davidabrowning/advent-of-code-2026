@@ -1,3 +1,5 @@
+using AdventOfCode2026.Objects;
+
 namespace AdventOfCode2026.Elves;
 
 public class Day03RunnerElf
@@ -6,12 +8,12 @@ public class Day03RunnerElf
     public void Go()
     {
         FileReaderElf fileReaderElf = new FileReaderElf();
-        TreeMapElf treeMapElf = new TreeMapElf(fileReaderElf.ReadFileAsStrings("InputData/Day03.txt"));
+        TreeMap treeMap = new TreeMap(fileReaderElf.ReadFileAsStrings("InputData/Day03.txt"));
 
-        int squareCount = treeMapElf.CountSquares();
+        int squareCount = treeMap.CountSquares();
         Console.WriteLine(squareCount);
 
-        int rotatedSquareCount = treeMapElf.CountRotatedSquares();
+        int rotatedSquareCount = treeMap.CountRotatedSquares();
         Console.WriteLine(rotatedSquareCount);
     }
 }
