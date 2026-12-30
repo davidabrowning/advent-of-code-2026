@@ -11,6 +11,7 @@ public class BarcodeTests
     [InlineData("??bg?v??", 4)]
     [InlineData("??b?????", 1)]
     [InlineData("???", 1)]
+    [InlineData("rgbdar", 5)]
     public void MininumInstructions_ReturnsExpectedCount(string input, int expectedCount)
     {
         // Arrange
