@@ -1,12 +1,12 @@
 namespace AdventOfCode2026.Elves;
 
-public class TreeMapElf
+public class TreeMap
 {
     public List<string> TreeRows { get; set; } = new List<string>();
     public int Width { get { return TreeRows[0].Length; } }
     public int Height { get { return TreeRows.Count; } }
 
-    public TreeMapElf(List<string> treeRows)
+    public TreeMap(List<string> treeRows)
     {
         TreeRows = treeRows;
     }
