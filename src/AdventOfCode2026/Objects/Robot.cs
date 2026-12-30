@@ -1,7 +1,6 @@
 using System.Text;
-using System.Linq;
 
-namespace AdventOfCode2026.Elves;
+namespace AdventOfCode2026.Objects;
 
 public class Robot
 {

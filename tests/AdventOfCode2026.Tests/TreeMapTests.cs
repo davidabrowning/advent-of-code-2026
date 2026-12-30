@@ -1,8 +1,9 @@
 using AdventOfCode2026.Elves;
+using AdventOfCode2026.Objects;
 
 namespace AdventOfCode2026.Tests;
 
-public class TreeMapElfTests
+public class TreeMapTests
 {
     [Theory]
     [InlineData("01", 1)]
@@ -20,11 +21,11 @@ public class TreeMapElfTests
         // Arrange
         FileReaderElf fileReaderElf = new FileReaderElf();
         List<string> treeRows = fileReaderElf.ReadFileAsStrings($"TestData/Day03/Part1/Test{testNum}.txt");
-        TreeMapElf treeMapElf = new TreeMapElf(treeRows);
+        TreeMap treeMap = new TreeMap(treeRows);
         int actualSquareCount;
 
         // Act
-        actualSquareCount = treeMapElf.CountSquares();
+        actualSquareCount = treeMap.CountSquares();
 
         // Assert
         Assert.Equal(expectedSquareCount, actualSquareCount);
@@ -44,11 +45,11 @@ public class TreeMapElfTests
         // Arrange
         FileReaderElf fileReaderElf = new FileReaderElf();
         List<string> treeRows = fileReaderElf.ReadFileAsStrings($"TestData/Day03/Part2/Test{testNum}.txt");
-        TreeMapElf treeMapElf = new TreeMapElf(treeRows);
+        TreeMap treeMap = new TreeMap(treeRows);
         int actualSquareCount;
 
         // Act
-        actualSquareCount = treeMapElf.CountRotatedSquares();
+        actualSquareCount = treeMap.CountRotatedSquares();
 
         // Assert
         Assert.Equal(expectedSquareCount, actualSquareCount);
