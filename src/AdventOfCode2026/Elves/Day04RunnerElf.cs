@@ -12,7 +12,11 @@ public class Day04RunnerElf
         foreach (string barcodeString in barcodeStrings)
             barcodes.Add(new Barcode(barcodeString));
         ShippingContainer container = new ShippingContainer(barcodes);
+
         int totalInstructions = container.TotalMinimumInstructions;
         Console.WriteLine(totalInstructions);
+
+        int singleInstructions = container.SingleInstructions;
+        Console.WriteLine(singleInstructions);
     }
 }
